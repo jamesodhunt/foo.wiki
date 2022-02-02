@@ -1,8 +1,8 @@
 # Acronyms
 
-See also [the glossary](Glossary.md).
+See also [the glossary](Glossary).
 
 
 ## ST
 
-See [Some Term](Glossary.md#some-term).
+See [Some Term](Glossary#some-term).
