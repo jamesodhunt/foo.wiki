@@ -2,4 +2,4 @@
 
 ## ST
 
-See [Glossary.md#some-term](Some Term).
+See [Some Term](Glossary.md#some-term).
